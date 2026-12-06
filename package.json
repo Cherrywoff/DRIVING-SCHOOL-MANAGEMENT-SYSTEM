@@ -1,7 +1,7 @@
 {
   "name": "driving-school-management-system",
   "version": "1.0.0",
-  "description": "Driving School Management System - Capstone Project",
+  "description": "Driving School Management System - Capstone Project for COCSIT Latur, SRTMUN",
   "scripts": {
     "build": "npm --prefix client run build",
     "server": "npm --prefix server run dev",
@@ -23,6 +23,6 @@
     "mysql",
     "tidb-cloud"
   ],
-  "author": "xyz",
+  "author": "Radheya Bharat Khandelwal",
   "license": "ISC"
 }

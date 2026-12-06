@@ -83,13 +83,10 @@ exports.login = async (req, res) => {
       });
     }
 
-    const normalizedEmail = email.trim().toLowerCase();
     const [rows] = await pool.query(
       `SELECT UserID, FullName, Email, PasswordHash, Role, Phone, LLRNumber, Address, Status
-       FROM UserMaster 
-       WHERE Email = ? 
-          OR (UserID = 5 AND ? IN ('parth.kulkarni@student.com', 'kulkarniparth1356@gmail.com', 'xyz@student.com', 'radheya.khandelwal@student.com'))`,
-      [normalizedEmail, normalizedEmail]
+       FROM UserMaster WHERE Email = ?`,
+      [email.trim().toLowerCase()]
     );
 
     if (rows.length === 0) {
